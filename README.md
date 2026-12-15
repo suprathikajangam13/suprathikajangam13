@@ -1,4 +1,5 @@
 Hi, I'm Suprathika!👋
+
 🎓 Engineering Student | Software Development Enthusiast
 
 I'm a Computer Science and Engineering student interested in software development, problem-solving, and learning new technologies.
