@@ -4,17 +4,16 @@ Computer Science & Engineering student focused on turning core algorithms and cl
 
 
 Technical Focus
-
 Development: Full-Stack Web Development, Software Engineering & Architecture
-
 Core Foundations: Data Structures & Algorithms, Database Management Systems
-
 Currently: Building real-world software, sharpening problem-solving skills, and preparing to contribute to open-source projects.
+
 
 What I've Built
 Movie Recommendation System — Built a content discovery web platform that curates and recommends movies tailored to user-selected genres.
 Contact Book with Prefix Search — Engineered a fast contact manager backed by prefix-based search for instant autocomplete and lookup.
 Student Analytics Platform — Created a data-driven dashboard designed to track, visualize, and analyze academic performance metrics.
+
 
 Connect With Me
 - GitHub: https://github.com/suprathikajangam13
