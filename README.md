@@ -2,9 +2,13 @@ Hi, I'm Suprathika 👋
 
 Computer Science & Engineering student focused on turning core algorithms and clean architecture into practical web applications. I enjoy figuring out how systems work under the hood—whether that means structuring data for fast lookups or building responsive user interfaces.
 
+
 Technical Focus
+
 Development: Full-Stack Web Development, Software Engineering & Architecture
+
 Core Foundations: Data Structures & Algorithms, Database Management Systems
+
 Currently: Building real-world software, sharpening problem-solving skills, and preparing to contribute to open-source projects.
 
 What I've Built
