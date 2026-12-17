@@ -14,6 +14,7 @@ Hi there I'm Suprathika Jangam
 ✦ ABOUT ME
 
 Name: Suprathika Jangam
+
 Role: Computer Science & Engineering Student
 Interests:
   - Software Development
@@ -29,9 +30,9 @@ I enjoy exploring how technology works behind the scenes and transforming ideas 
 ⚡ FEATURED PROJECTS
 
 Project| Description
-📇 Contact Book with Prefix Search| A contact management application featuring Trie-based prefix searching, autocomplete, and efficient data retrieval.
-🎬 Movie Recommendation System| A genre-based movie discovery platform that helps users explore and find movies through interactive recommendations.
-📊 Student Analytics Platform| A data-driven dashboard designed to visualize academic performance, identify trends, and support student success.
+- 📇 Contact Book with Prefix Search| A contact management application featuring Trie-based prefix searching, autocomplete, and efficient data retrieval.
+- 🎬 Movie Recommendation System| A genre-based movie discovery platform that helps users explore and find movies through interactive recommendations.
+- 📊 Student Analytics Platform| A data-driven dashboard designed to visualize academic performance, identify trends, and support student success.
 
 🛠️ TECH STACK
 
