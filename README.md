@@ -1,4 +1,4 @@
-Hi there I'm Suprathika
+Hi there I'm Suprathika jangam
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Aspiring+Software+Developer;Building+Ideas+Into+Working+Applications;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
